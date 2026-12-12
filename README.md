@@ -4,6 +4,22 @@ A small gallery of single-file HTML pages, hosted on `art.naurolabs.com`.
 
 Each piece is a single HTML file — no build step, no framework, no backend. Push to `main` and it's live within a minute.
 
+## Solution flow
+
+The submission form makes files; it does not upload them. A piece reaches the
+gallery only after a contributor adds the page and its gallery link to the repo.
+
+```mermaid
+flowchart TD
+    Form["Fill out the form in a browser"] --> Files["Download the HTML and copy its gallery link"]
+    Files --> Commit["Commit the page and link to the repo"]
+    Manual["Alternatively write the piece by hand"] --> Commit
+    Commit --> Pages["GitHub Pages serves the gallery"]
+    Pages --> Visit["Visitor opens the standalone artwork"]
+```
+
+Follow the [file generator](submit.html) and the [gallery](index.html).
+
 ## How to add a new piece
 
 ### Option A — use the submission form
