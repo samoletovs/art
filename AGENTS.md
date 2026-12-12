@@ -2,6 +2,12 @@
 
 > Copilot / Claude / agents working in this repo: read this first.
 
+## Diagram maintenance
+
+Update the [solution flow](README.md#solution-flow) in the same PR when a depicted
+trigger, decision, handoff, store or outcome changes. Check its source links and
+preview the diagram. An internal refactor that changes neither needs no redraw.
+
 ## What this is
 
 A small gallery of single-file static HTML pages, hosted on GitHub Pages at `art.naurolabs.com`. Sister project to [`playground`](https://github.com/samoletovs/playground) (kids' HTML games). Both are deliberately **off the NauroLabs platform path** — no Azure SWA, no Functions, no auth, no bundler.
